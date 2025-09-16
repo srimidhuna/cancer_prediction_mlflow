@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/6af01ceea27d435a9dcae4a3d445a65d/artifacts
+end_time: 1757983327599
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 6af01ceea27d435a9dcae4a3d445a65d
+run_name: nervous-sponge-652
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757983318172
+status: 3
+tags: []
+user_id: Hxtreme

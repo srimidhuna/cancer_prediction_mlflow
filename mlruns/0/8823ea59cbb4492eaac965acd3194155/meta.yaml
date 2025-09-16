@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/8823ea59cbb4492eaac965acd3194155/artifacts
+end_time: 1757983471847
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 8823ea59cbb4492eaac965acd3194155
+run_name: skittish-robin-691
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757983471642
+status: 4
+tags: []
+user_id: Hxtreme

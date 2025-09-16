@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/d2a7ea2f3dea431f895f8b4f263fe691/artifacts
+deleted_time: 1757982283898
+end_time: 1757980501035
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: d2a7ea2f3dea431f895f8b4f263fe691
+run_name: likeable-auk-82
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757980496259
+status: 4
+tags: []
+user_id: Hxtreme

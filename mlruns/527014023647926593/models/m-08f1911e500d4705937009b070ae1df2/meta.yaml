@@ -1,0 +1,10 @@
+artifact_location: file:///D:/AI_WORKFORCE/mlops/mlruns/527014023647926593/models/m-08f1911e500d4705937009b070ae1df2/artifacts
+creation_timestamp: 1757996015929
+experiment_id: '527014023647926593'
+last_updated_timestamp: 1757996028988
+model_id: m-08f1911e500d4705937009b070ae1df2
+model_type: null
+name: random_forest_model
+source_run_id: c1c918d99a84419ba95615a4030c441f
+status: 2
+status_message: null

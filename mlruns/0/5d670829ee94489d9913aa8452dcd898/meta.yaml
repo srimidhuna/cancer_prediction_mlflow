@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/5d670829ee94489d9913aa8452dcd898/artifacts
+end_time: 1757995352486
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 5d670829ee94489d9913aa8452dcd898
+run_name: random_forest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757995345403
+status: 4
+tags: []
+user_id: Hxtreme

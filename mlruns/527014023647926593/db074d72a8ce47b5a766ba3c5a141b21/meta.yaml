@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/AI_WORKFORCE/mlops/mlruns/527014023647926593/db074d72a8ce47b5a766ba3c5a141b21/artifacts
+end_time: 1757995547881
+entry_point_name: ''
+experiment_id: '527014023647926593'
+lifecycle_stage: active
+run_id: db074d72a8ce47b5a766ba3c5a141b21
+run_name: Random Forest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757995540677
+status: 3
+tags: []
+user_id: Hxtreme

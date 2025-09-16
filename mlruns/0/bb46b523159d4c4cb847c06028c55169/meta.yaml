@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/bb46b523159d4c4cb847c06028c55169/artifacts
+end_time: 1757982928096
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: bb46b523159d4c4cb847c06028c55169
+run_name: wistful-fly-891
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757982928021
+status: 4
+tags: []
+user_id: Hxtreme

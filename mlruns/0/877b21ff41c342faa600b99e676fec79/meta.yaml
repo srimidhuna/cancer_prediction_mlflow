@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/877b21ff41c342faa600b99e676fec79/artifacts
+end_time: 1757983121100
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 877b21ff41c342faa600b99e676fec79
+run_name: serious-lark-277
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757983121026
+status: 4
+tags: []
+user_id: Hxtreme
